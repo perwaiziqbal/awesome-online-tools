@@ -5688,5 +5688,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
-  }
+  },
+  {
+  "name": "BrickAndBudget",
+  "url": "https://brickandbudget.com/",
+  "description": "Twelve free US home cost calculators with dated, sourced, editable rates, separate materials and labor lines, shopping lists, and no sign-up.",
+  "category": "Calculator Tools",
+  "pricing": "Free",
+  "featured": false
+}
 ]

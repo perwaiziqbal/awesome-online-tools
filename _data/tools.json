@@ -1171,6 +1171,54 @@
     "featured": false
   },
   {
+    "name": "BA II Plus TVM Calculator",
+    "url": "https://baiiplus.org/tvm-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Solve for N, I/Y, PV, PMT or FV using BA II Plus conventions, with matching keystroke steps generated from your inputs.",
+    "featured": false
+  },
+  {
+    "name": "UK Self-Employed Income and Expenses Tool",
+    "url": "https://traqxsoftware.com/self-employed-income-and-expenses-spreadsheet",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Add up UK self-employed sales and costs under HMRC headings, with matching SA103S box numbers and CSV download. Runs in the browser.",
+    "featured": false
+  },
+  {
+    "name": "UK Rental Income and Expenses Tool",
+    "url": "https://traqxsoftware.com/rental-income-and-expenses-spreadsheet",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Add up a UK landlord's rent and costs under HMRC headings, with matching SA105 box numbers and CSV download. Runs in the browser.",
+    "featured": false
+  },
+  {
+    "name": "LocalTieout",
+    "url": "https://wubiaoqing.github.io/localtieout/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Convert bank and credit-card statement PDFs to CSV in your browser, checking running balances; Excel, QBO and OFX exports are paid.",
+    "featured": false
+  },
+  {
+    "name": "Mapline Ops Parcel DIM-Weight Auditor",
+    "url": "https://maplineops-parcel-auditor.pages.dev/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Audit UPS, FedEx, USPS, ShipStation and Pirate Ship invoice CSVs in the browser for dimensional-weight adjustments, surcharge spikes and duplicate charges.",
+    "featured": false
+  },
+  {
+    "name": "Marketplace Fee Calculator",
+    "url": "https://fasttikmp3.com/tools/marketplace-fee-calculator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate Amazon marketplace net payout, profit and break-even price from sale price, referral percentage, FBA fee and product cost.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1320,6 +1368,22 @@
     "category": "AI Tools",
     "pricing": "Freemium",
     "description": "Remove watermarks, logos and text overlays from videos, images and GIFs with AI; limited free image attempts, video processing needs sign-in and credits.",
+    "featured": false
+  },
+  {
+    "name": "WorkBuddy Skill Directory",
+    "url": "https://workbuddyskill.com/skills/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Chinese-language directory of thirty-seven WorkBuddy skills with search, scene, source and rating filters, plus installation notes and source links.",
+    "featured": false
+  },
+  {
+    "name": "AI Hairstyle Changer",
+    "url": "https://hairstyleaichanger.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Analyze face shape and preview hairstyles and colors on a selfie; diagnosis is free, try-ons use sign-in credits and paid packs.",
     "featured": false
   },
   {
@@ -1601,6 +1665,14 @@
     "category": "Writing Tools",
     "pricing": "Free",
     "description": "Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter.",
+    "featured": false
+  },
+  {
+    "name": "Bold Text Generator",
+    "url": "https://huain12.github.io/bold-text-generator/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Convert plain text into bold and 25 other Unicode styles, preview them live, then copy and paste anywhere online.",
     "featured": false
   },
   {
@@ -1940,6 +2012,14 @@
     "featured": false
   },
   {
+    "name": "CSV to Table",
+    "url": "https://csvtotable.org/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Converts CSV text or files into a sortable, searchable table in the browser, with export to HTML, Excel, Markdown and JSON.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2236,6 +2316,30 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Free browser-local PDF tool to merge files, delete, rotate and reorder pages, print results and export pages as PNG or JPEG images.",
+    "featured": false
+  },
+  {
+    "name": "PDF Smart Kit",
+    "url": "https://pdfsmartkit.org/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Browser-based suite of 36 PDF tools for organizing, converting, editing and securing files, with no signup, uploads or watermarks.",
+    "featured": false
+  },
+  {
+    "name": "LabelPDF",
+    "url": "https://labelpdf.app/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Create millimeter-accurate vector PDF labels, Avery-compatible sheets, 4x6 thermal shipping labels, Excel batch mailers, and Amazon FNSKU barcodes locally with zero login.",
+    "featured": false
+  },
+  {
+    "name": "ZeePDF",
+    "url": "https://pdf.zeeconvert.com/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Merge, split, sign, compress and convert PDF files in the browser, or increase a small PDF to a chosen size.",
     "featured": false
   },
   {
@@ -2793,6 +2897,62 @@
     "featured": false
   },
   {
+    "name": "SizeCompare Animal Size Comparison",
+    "url": "https://sizecompare.org/animal-size-comparison/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Compare animal heights, weights and lifespans at true scale with sourced measurements, then download a PNG or print the comparison.",
+    "featured": false
+  },
+  {
+    "name": "VoiceGames Voice Flappy",
+    "url": "https://voicegames.org/games/voice-flappy",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Voice-controlled browser game where making noise lifts the bird and going quiet lets it fall, with no download or account needed.",
+    "featured": false
+  },
+  {
+    "name": "Bubble Shooter Arcade",
+    "url": "https://bubbleshooter.fans/games/bubble-shooter-arcade/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Sixty-second bubble-shooter arcade rounds with a dropping board, combos, power-ups and a five-second freeze, playable free without sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Turtle Mahjong Solitaire",
+    "url": "https://mahjongsolitaire.fun/layouts/turtle",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play a solvable one-hundred-forty-four-tile Turtle mahjong layout in the browser with undo, hints, shuffle, keyboard controls and nine tile sets.",
+    "featured": false
+  },
+  {
+    "name": "Pinball Pop Classic Pinball",
+    "url": "https://pinballpop.fun/classic-pinball",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play classic browser pinball with three balls, lighting red and gold POP bumpers to build a lasting score multiplier.",
+    "featured": false
+  },
+  {
+    "name": "Gumivoo (DleCentral)",
+    "url": "https://dlecentral.com/play/gumivoo",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play a daily or practice spatial puzzle: slice a jelly shape into two pieces and slide them into a perfect square, no account.",
+    "featured": false
+  },
+  {
+    "name": "GamesHaven",
+    "url": "https://www.getgameshaven.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play three free browser arcade games, a space shooter, mountain climbing game and island adventure, with no download or account required.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -3231,6 +3391,46 @@
     "category": "Design Tools",
     "pricing": "Free",
     "description": "Repair non-watertight STL meshes locally in your browser: stitch cracked edges, patch holes, fix normals and download slicer-ready Binary STL.",
+    "featured": false
+  },
+  {
+    "name": "Signature Generator Pro",
+    "url": "https://huain12.github.io/signature-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create a handwritten-style signature online, customize its color and size, then download it as a PNG image.",
+    "featured": false
+  },
+  {
+    "name": "Birthday Card Maker",
+    "url": "https://huain12.github.io/birthday-card-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create personalized birthday and congratulations cards with a name, message and photo, then download or share them for free.",
+    "featured": false
+  },
+  {
+    "name": "Holy Memory Christmas Cards",
+    "url": "https://holy-memory.com/wishes",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Free browser tool that makes animated Christmas cards with Bible verses, a wax-sealed envelope, and share links, with no signup.",
+    "featured": false
+  },
+  {
+    "name": "Virtual Chapel Daily Bible Verse Card Maker",
+    "url": "https://virtualchapel.org/tools/daily-bible-verse-card/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Creates shareable daily Bible verse and morning prayer cards as PNG or printable PDF in story and square formats, without login.",
+    "featured": false
+  },
+  {
+    "name": "E-Card Maker",
+    "url": "https://huain12.github.io/ecard-maker/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Create animated greeting cards in your browser from templates for birthdays, weddings, anniversaries and festivals, then download or share them.",
     "featured": false
   },
   {
@@ -4571,6 +4771,78 @@
     "featured": false
   },
   {
+    "name": "ExoChat NPS Calculator",
+    "url": "https://exo-chat.com/nps-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculates Net Promoter Score with a confidence interval from pasted scores or counts and checks whether a change between two surveys is real.",
+    "featured": false
+  },
+  {
+    "name": "HowHeavy Weight Converter",
+    "url": "https://howheavy.org/weight-converter/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert kilograms, pounds, ounces, stone, tons and jin using exact NIST factors, with a one-to-one-hundred kilogram conversion chart included.",
+    "featured": false
+  },
+  {
+    "name": "TRAQX Cake Pricing Calculator",
+    "url": "https://traqxsoftware.com/cake-pricing-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Work out a cake's price in pounds from ingredients, time, oven costs, packaging, profit and selling fees. Runs in the browser.",
+    "featured": false
+  },
+  {
+    "name": "GravCalc",
+    "url": "https://gravcalc.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free cubic yard calculator for gravel, concrete, mulch, topsoil and sand, estimating volume, weight, bags and material cost.",
+    "featured": false
+  },
+  {
+    "name": "Pay-Per-Lead Calculator",
+    "url": "https://aivideoleads.com/tools/lead-economics-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free calculator for home-services contractors to model cost per lead, bad-lead rate, close rate and revenue per lead before buying leads.",
+    "featured": false
+  },
+  {
+    "name": "Vedic vs. Western Birth Chart Converter",
+    "url": "https://kalimathastrology.com/vedic-vs-western-birth-chart/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compares Vedic Lahiri sidereal and Western tropical birth-chart planetary positions side by side from birth date, time and place, without login.",
+    "featured": false
+  },
+  {
+    "name": "Calcfluence",
+    "url": "https://calcfluence.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free calculators estimating YouTube, Instagram and TikTok creator earnings from published rate ranges, with instant results and no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "Sumbelo",
+    "url": "https://sumbelo.es",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free Spanish calculators for net salary, unemployment, mortgages, taxes, health and everyday costs, with instant results and no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "HouseHaven",
+    "url": "https://www.gethousehaven.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free home improvement calculators for roofing, flooring, concrete, paint, landscaping and renovation projects, usable in the browser without signing up.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -4960,6 +5232,14 @@
     "featured": false
   },
   {
+    "name": "FollowerChange",
+    "url": "https://followerchange.com/compare-followers",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Compare your Instagram followers and following from your own data export, entirely in your browser, with no password, login, or upload required.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -5106,6 +5386,14 @@
     "featured": false
   },
   {
+    "name": "Enfect Bulk URL Checker",
+    "url": "https://www.enfect.com/url-tools/bulk-checker",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Check HTTP status codes and response times for lists of URLs, find broken links, and export results to CSV without signup.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -5191,6 +5479,14 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Play browser-synthesized Web Audio soundboard presets, customize a pad board, and export WAV clips locally without installing anything.",
+    "featured": false
+  },
+  {
+    "name": "Fix My Speaker",
+    "url": "https://huain12.github.io/fix-my-speaker/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, with no sign-up required.",
     "featured": false
   },
   {
@@ -5442,6 +5738,78 @@
     "featured": false
   },
   {
+    "name": "timer.cool Countdown Timer",
+    "url": "https://timer.cool/timer/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Fullscreen countdown and count-up timer with thirty-five clock faces, a chime at zero, repeat mode and no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "WheelYesNo Coin Flip",
+    "url": "https://wheelyesno.com/coin-flip/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Flip a virtual coin for heads or tails, with counts, streaks, flip history and best of 3, 5 or 7 matches.",
+    "featured": false
+  },
+  {
+    "name": "WheelYesNo Team Generator",
+    "url": "https://wheelyesno.com/team-generator/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Split a list of names into random teams or groups, with keep-apart pairs, skill balancing and reshuffle in one click.",
+    "featured": false
+  },
+  {
+    "name": "WheelYesNo Spin the Wheel",
+    "url": "https://wheelyesno.com/spin-the-wheel/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Add up to 24 entries, set weights, and spin to pick a winner, with elimination rounds and a fairness test.",
+    "featured": false
+  },
+  {
+    "name": "DeviceUtils",
+    "url": "https://deviceutils.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser suite of hardware diagnostic tools for testing monitors, mice, keyboards, webcams, microphones and speakers, with no login or installation required.",
+    "featured": false
+  },
+  {
+    "name": "Handwriting Slant Tool",
+    "url": "https://handwritingpersonalitytest.online/tools/slant",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Measure handwriting slant by aligning a guide with a downstroke in your photo, reading the angle in degrees without uploading.",
+    "featured": false
+  },
+  {
+    "name": "Nofuzz",
+    "url": "https://nofuzztools.com/en",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser tools that merge and sign PDFs, create QR codes, convert images and run quick calculations, with no account needed.",
+    "featured": false
+  },
+  {
+    "name": "KI-Lebenslauf ATS-Check",
+    "url": "https://ki-lebenslauf.de/ats-check/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free German-language resume checker that shows the text and reading order an applicant tracking system extracts from your PDF, without account or subscription.",
+    "featured": false
+  },
+  {
+    "name": "GridFix",
+    "url": "https://gridfix.site",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for fixing spreadsheet and CSV data, resizing and converting images, and merging, splitting or compressing PDF files.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -5671,6 +6039,38 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Free image tools that run in your browser to convert formats, resize, compress and create ICO files locally without uploading your photos.",
+    "featured": false
+  },
+  {
+    "name": "XGC Image Compressor",
+    "url": "https://xgc.ai/tools/image-compressor/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG, PNG and WebP images to a target size such as 200 KB or 1 MB in the browser, with no upload or sign-in.",
+    "featured": false
+  },
+  {
+    "name": "Pixel Tools Hub",
+    "url": "https://huain12.github.io/pixel-tools/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free browser-based hub of 60 image and design tools, including background removal, photo effects, SVG conversion and social image makers, with no signup.",
+    "featured": false
+  },
+  {
+    "name": "ThumbGlance",
+    "url": "https://thumbglance.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Preview a local YouTube thumbnail in six layouts, compare two video cards, check crops and readability, and export a preview sheet.",
+    "featured": false
+  },
+  {
+    "name": "ZeeResizer",
+    "url": "https://resizer.zeeconvert.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size.",
     "featured": false
   },
   {

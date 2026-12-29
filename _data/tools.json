@@ -1219,6 +1219,78 @@
     "featured": false
   },
   {
+    "name": "Mapline Ops Sales Tax Economic Nexus CSV Analyzer",
+    "url": "https://maplineops-nexus-analyzer.pages.dev/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Checks Shopify, Amazon, Stripe and WooCommerce order CSVs against state economic nexus thresholds for all 50 states and DC, in the browser.",
+    "featured": false
+  },
+  {
+    "name": "401kCalc",
+    "url": "https://401kcalc.net/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free US 401(k) retirement calculator projecting your balance in today's dollars using 2027 IRS limits, employer match, fees, and inflation, entirely in-browser.",
+    "featured": false
+  },
+  {
+    "name": "Contractor Estimate Markup & Gross Margin Calculator",
+    "url": "https://apps.newideas.cc/tools/contractor-estimate-markup-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate contractor labor and material markup, true gross margin, and overhead break-even, with printable internal or client-safe bid sheets in your browser.",
+    "featured": false
+  },
+  {
+    "name": "UAE Gold Rate Today",
+    "url": "https://ahmadlashari55.github.io/uae-daily-tools/gold-rate/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Daily Dubai gold rate per gram for 24K, 22K, 21K and 18K in AED, with tola prices, VAT-inclusive totals and price history.",
+    "featured": false
+  },
+  {
+    "name": "AED to PKR Converter",
+    "url": "https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Convert UAE dirham to Pakistani rupees at the daily interbank rate, with open-market rates, amount tables and conversion history included.",
+    "featured": false
+  },
+  {
+    "name": "SellerUnitMath FBA Profit Calculator",
+    "url": "https://sellerunitmath.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate Amazon FBA contribution per unit, margin, ROI and break-even price from the fee figures in your own Seller Central report.",
+    "featured": false
+  },
+  {
+    "name": "Will I run out of money?",
+    "url": "https://sundaybysunday.com/resources/tools/will-i-run-out-of-money",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "See how many months your business money will last, using your bank balance, monthly income, monthly costs and one large upcoming bill. No sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Paycheck50",
+    "url": "https://paycheck50.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Paycheck calculators for all 50 US states: take-home pay after federal and state taxes, plus hourly, overtime and bonus calculators.",
+    "featured": false
+  },
+  {
+    "name": "CalcHub",
+    "url": "https://calchub-kappa-lyart.vercel.app/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free online calculators for profit margin, compound interest, loans, savings, zakat, currency and discounts, with plain-English guides and no sign-up.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -2020,6 +2092,86 @@
     "featured": false
   },
   {
+    "name": "HAR Viewer & Sanitizer",
+    "url": "https://toolsofweb.com/tools/dev/har-viewer",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Client-side HAR viewer and sanitizer: leak audit finds every copy of each secret including encoded forms, removes them, verifies none remain, no upload, no ads.",
+    "featured": false
+  },
+  {
+    "name": "CloudGPUCalc Cloud GPU Price Comparison",
+    "url": "https://cloudgpucalc.com/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compare observed cloud GPU hourly rates across seven providers, filtered by GPU model, VRAM, billing type and card allocation.",
+    "featured": false
+  },
+  {
+    "name": "CloudGPUCalc LLM VRAM Calculator",
+    "url": "https://cloudgpucalc.com/llm-vram-calculator/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Estimate LLM inference memory from model geometry, weight precision, context length, batch size, attention cache and runtime overhead in your browser.",
+    "featured": false
+  },
+  {
+    "name": "CloudGPUCalc Fine-Tuning & Inference Cost Estimator",
+    "url": "https://cloudgpucalc.com/gpu-cost-estimator/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Estimate monthly LLM inference spend or one fine-tuning run's cost from measured throughput, hourly GPU rates, scaling and idle time.",
+    "featured": false
+  },
+  {
+    "name": "FacturSeal XRechnung & ZUGFeRD Error Code Fixer",
+    "url": "https://facturseal.newideas.cc/tools/xrechnung-error-code-fixer/",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Browser-local English and German lookup and XML fixer for 34 XRechnung, ZUGFeRD, and Peppol error codes, highlighting failing lines with UBL and CII fixes.",
+    "featured": false
+  },
+  {
+    "name": "JSONPathDesk",
+    "url": "https://jsonpathdesk.com/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Find values in JSON with JSONPath expressions in your browser; large integers keep their exact source text and matches can be copied or downloaded.",
+    "featured": false
+  },
+  {
+    "name": "MarkupSprig XML to JSON",
+    "url": "https://markupsprig.com/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Convert well-formed XML to JSON in your browser with documented rules for attributes, text and repeated elements; a separate page converts XML to CSV.",
+    "featured": false
+  },
+  {
+    "name": "Number Base Converter",
+    "url": "https://base-converter.com/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Convert integers between binary, decimal and hexadecimal in your browser, with exact results for numbers larger than 64 bits and no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "FormatSpot",
+    "url": "https://formatspot.com/json-repair",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Repair broken or truncated LLM JSON in your browser and convert it to CSV, YAML, SQL, TypeScript, Zod, JSON Schema or XML.",
+    "featured": false
+  },
+  {
+    "name": "Rowtation",
+    "url": "https://rowtation.pages.dev/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Open, view, sort, search and edit CSV, TSV, JSON, NDJSON and XML files in the browser, then export to any of those formats.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2340,6 +2492,30 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Merge, split, sign, compress and convert PDF files in the browser, or increase a small PDF to a chosen size.",
+    "featured": false
+  },
+  {
+    "name": "Print Grid Fit",
+    "url": "https://printgridfit.com/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free printable graph paper PDFs in US Letter and A4 with exact square counts and a printed ruler scale check without login.",
+    "featured": false
+  },
+  {
+    "name": "CECO PDF",
+    "url": "https://cecopdf.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Replace a wrong word in a PDF or scan in the document's own font, with page-by-page comparison; download requires email confirmation.",
+    "featured": false
+  },
+  {
+    "name": "Toolful",
+    "url": "https://toolful.app/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free PDF, image and calculator tools that run locally in your browser, with no upload, account, watermark or daily quota.",
     "featured": false
   },
   {
@@ -3431,6 +3607,22 @@
     "category": "Design Tools",
     "pricing": "Free",
     "description": "Create animated greeting cards in your browser from templates for birthdays, weddings, anniversaries and festivals, then download or share them.",
+    "featured": false
+  },
+  {
+    "name": "FontTry",
+    "url": "https://fonttry.com/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Preview fonts listed for commercial use with your own text, check missing glyphs, and export styled titles as transparent PNG files.",
+    "featured": false
+  },
+  {
+    "name": "CadToPage DXF and DWG to PDF",
+    "url": "https://cadtopage.com/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Open supported 2D DXF and DWG drawings in your browser, see which entities could not be drawn, and export a fitted A4 raster PDF.",
     "featured": false
   },
   {
@@ -4843,6 +5035,158 @@
     "featured": false
   },
   {
+    "name": "Support Cost Calculator",
+    "url": "https://fasttikmp3.com/tools/support-cost-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate monthly support hours, cost, AI deflection savings and break-even percentage from conversation volume, handling minutes and hourly support cost.",
+    "featured": false
+  },
+  {
+    "name": "Your Death Clock",
+    "url": "https://yourdeathclock.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate remaining years, survival odds to 80, 90, and 100, and aging-parent holiday visits using official SSA, ONS, and UN life tables.",
+    "featured": false
+  },
+  {
+    "name": "ShipDensity NMFC Freight Class Calculator",
+    "url": "https://shipdensity.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate NMFC 13-tier freight class from handling-unit dimensions and weight, with density, volume and reclassification-risk checks in your browser.",
+    "featured": false
+  },
+  {
+    "name": "ShipDensity Freight Density Calculator",
+    "url": "https://shipdensity.com/freight-density-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Combine handling units to calculate freight density in PCF and kilograms per cubic meter, with volume, gross weight and class shown.",
+    "featured": false
+  },
+  {
+    "name": "ShipDensity CBM Calculator",
+    "url": "https://shipdensity.com/cbm-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Total mixed cartons in CBM and compare air dimensional weight, ocean weight-measure and practical 20ft and 40ft container loading limits.",
+    "featured": false
+  },
+  {
+    "name": "ShipDensity Dimensional Weight Calculator",
+    "url": "https://shipdensity.com/dimensional-weight-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare UPS, FedEx, USPS and DHL dimensional and billable package weights side by side using carrier divisors and rounding rules.",
+    "featured": false
+  },
+  {
+    "name": "ShipDensity Pallet Stacking Calculator",
+    "url": "https://shipdensity.com/pallet-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Plan carton layers on GMA, EPAL, ISO or custom pallets, comparing rotations, cartons per pallet, gross weight and loaded height.",
+    "featured": false
+  },
+  {
+    "name": "3D Filament Spool Weight & Remaining Length Calculator",
+    "url": "https://apps.newideas.cc/tools/3d-filament-spool-weight-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Weigh partial PLA, PETG, or ABS spools against 13 empty-reel tare presets, convert grams to meters, and check multi-plate print fit in-browser.",
+    "featured": false
+  },
+  {
+    "name": "ConcretePourCalc",
+    "url": "https://concretepourcalc.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free concrete calculators for slabs, footings, driveways and patios — cubic yards, 40/60/80 lb bag counts and ready-mix cost, no signup.",
+    "featured": false
+  },
+  {
+    "name": "True Cost Calculator (Is It Worth Buying)",
+    "url": "https://isitworthbuying.org/tools/true-cost-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-local ownership calculator comparing sticker price, checkout upsells, subscriptions, return-shipping risk, and three-year costs against retail benchmarks for preset or custom products.",
+    "featured": false
+  },
+  {
+    "name": "Intelligent Calculator",
+    "url": "https://intelcalculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Hundreds of free online calculators with formulas and worked examples for finance, math, health, construction, and conversions, usable instantly without signup.",
+    "featured": false
+  },
+  {
+    "name": "aivd.ai AI Video Cost Calculator",
+    "url": "https://aivd.ai/video-cost-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Compare per-clip AI video generation credit costs across Kling, Veo, Hailuo, Seedance, Wan, and Vidu models by resolution, duration, and audio settings.",
+    "featured": false
+  },
+  {
+    "name": "Pakistan Bijli Bill Calculator",
+    "url": "https://ahmadlashari55.github.io/pak-free-tools/bijli-bill-calculator.html",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate a Pakistan electricity bill from units used using NEPRA slabs, taxes and surcharges; interface mixes English with Roman Urdu.",
+    "featured": false
+  },
+  {
+    "name": "VixWall LED Wall Calculator",
+    "url": "https://vixwall.com/calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-based LED video wall calculator for sizing cabinet matrices, native resolution, NovaStar ports, peak circuit amps, 5-year power TCO, and client-side BOM PDF.",
+    "featured": false
+  },
+  {
+    "name": "Pixels to Inches Converter",
+    "url": "https://pixels-to-inches-converter.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert pixels to inches, centimetres or millimetres at a chosen PPI, work out pixels for a print size, and calculate screen pixel density.",
+    "featured": false
+  },
+  {
+    "name": "Website-Kosten-Rechner",
+    "url": "https://webseite-kosten.de/website-kosten-rechner/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "German-language calculator that estimates the price of a new website from its type, page count and features, based on the published prices of Webseite-Kosten.de.",
+    "featured": false
+  },
+  {
+    "name": "DestinyField",
+    "url": "https://destinyfield.com",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "BaZi chart, feng shui Kua and flying-star calculators, Chinese zodiac and auspicious-date tools that run instantly in your browser.",
+    "featured": false
+  },
+  {
+    "name": "HenMath",
+    "url": "https://henmath.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free backyard chicken flock planner with coop, feed and egg-cost calculators, a breed database, and US city chicken-rule guides.",
+    "featured": false
+  },
+  {
+    "name": "RafterNest",
+    "url": "https://www.rafternest.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free home renovation calculators for paint, flooring, roofing and material costs, with DIY guides explaining measurements, waste factors and price ranges.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -5240,6 +5584,22 @@
     "featured": false
   },
   {
+    "name": "iStoryTracker",
+    "url": "https://istorytracker.com/",
+    "category": "Social Media Tools",
+    "pricing": "Freemium",
+    "description": "View public Instagram Stories, Highlights, posts and Reels anonymously without login; one free Story and Posts search daily, downloads require paid plan.",
+    "featured": false
+  },
+  {
+    "name": "FontDecor",
+    "url": "https://fontdecor.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Free fancy text and font generators with copy-paste styles, symbols and text effects for social media bios, captions and messages.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -5394,6 +5754,14 @@
     "featured": false
   },
   {
+    "name": "QueryMint",
+    "url": "https://querymint.pages.dev/",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "description": "Analyze Google Search Console CSV exports locally to detect keyword cannibalization, striking-distance CTR opportunities and topic clusters; free up to 2,500 rows.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -5487,6 +5855,14 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, with no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "SemitoneDock WAV Pitch Changer",
+    "url": "https://semitonedock.com/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Change the pitch of a 16-bit WAV file by whole semitones in your browser without changing its duration; a separate page transposes chords.",
     "featured": false
   },
   {
@@ -5810,6 +6186,38 @@
     "featured": false
   },
   {
+    "name": "Meeting Cost Calculator",
+    "url": "https://fasttikmp3.com/tools/meeting-cost-calculator",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Calculate per-meeting, weekly and monthly meeting cost from attendee count, average hourly rate and duration, plus savings from ending early.",
+    "featured": false
+  },
+  {
+    "name": "ContractMint",
+    "url": "https://contractmint-8b6.pages.dev",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Draft freelance statements of work, consulting agreements, monthly retainers, and NDAs locally in your browser, with vector PDF export and zero uploads.",
+    "featured": false
+  },
+  {
+    "name": "Simple Counter",
+    "url": "https://www.simplecounter.net/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free online counters for clicks, tally marks, reps, people and countdowns, with printable tally sheets and no signup needed.",
+    "featured": false
+  },
+  {
+    "name": "LetsRandomize",
+    "url": "https://letsrandomize.org",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Free collection of 36 browser random tools including a spinning wheel, list randomizer and team generator, with a paid Pro workspace planned.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -6071,6 +6479,14 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size.",
+    "featured": false
+  },
+  {
+    "name": "Image Format Converter",
+    "url": "https://image-format-converter.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Convert one PNG, JPEG or static WebP image to PNG, WebP or JPEG in your browser, keeping transparency where the output format supports it.",
     "featured": false
   },
   {

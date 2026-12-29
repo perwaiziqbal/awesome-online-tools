@@ -99,6 +99,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Pixel Tools Hub](https://huain12.github.io/pixel-tools/) — Free browser-based hub of 60 image and design tools, including background removal, photo effects, SVG conversion and social image makers, with no signup. _Free_
 - [ThumbGlance](https://thumbglance.com/) — Preview a local YouTube thumbnail in six layouts, compare two video cards, check crops and readability, and export a preview sheet. _Free_
 - [ZeeResizer](https://resizer.zeeconvert.com/) — Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size. _Free_
+- [Image Format Converter](https://image-format-converter.com/) — Convert one PNG, JPEG or static WebP image to PNG, WebP or JPEG in your browser, keeping transparency where the output format supports it. _Free_
 
 ### Finance Tools
 
@@ -230,6 +231,15 @@ A community directory of free online tools submitted by their makers — calcula
 - [LocalTieout](https://wubiaoqing.github.io/localtieout/) — Convert bank and credit-card statement PDFs to CSV in your browser, checking running balances; Excel, QBO and OFX exports are paid. _Freemium_
 - [Mapline Ops Parcel DIM-Weight Auditor](https://maplineops-parcel-auditor.pages.dev/) — Audit UPS, FedEx, USPS, ShipStation and Pirate Ship invoice CSVs in the browser for dimensional-weight adjustments, surcharge spikes and duplicate charges. _Freemium_
 - [Marketplace Fee Calculator](https://fasttikmp3.com/tools/marketplace-fee-calculator) — Calculate Amazon marketplace net payout, profit and break-even price from sale price, referral percentage, FBA fee and product cost. _Free_
+- [Mapline Ops Sales Tax Economic Nexus CSV Analyzer](https://maplineops-nexus-analyzer.pages.dev/) — Checks Shopify, Amazon, Stripe and WooCommerce order CSVs against state economic nexus thresholds for all 50 states and DC, in the browser. _Freemium_
+- [401kCalc](https://401kcalc.net/) — Free US 401(k) retirement calculator projecting your balance in today's dollars using 2027 IRS limits, employer match, fees, and inflation, entirely in-browser. _Free_
+- [Contractor Estimate Markup & Gross Margin Calculator](https://apps.newideas.cc/tools/contractor-estimate-markup-calculator/) — Calculate contractor labor and material markup, true gross margin, and overhead break-even, with printable internal or client-safe bid sheets in your browser. _Free_
+- [UAE Gold Rate Today](https://ahmadlashari55.github.io/uae-daily-tools/gold-rate/) — Daily Dubai gold rate per gram for 24K, 22K, 21K and 18K in AED, with tola prices, VAT-inclusive totals and price history. _Free_
+- [AED to PKR Converter](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/) — Convert UAE dirham to Pakistani rupees at the daily interbank rate, with open-market rates, amount tables and conversion history included. _Free_
+- [SellerUnitMath FBA Profit Calculator](https://sellerunitmath.com/) — Calculate Amazon FBA contribution per unit, margin, ROI and break-even price from the fee figures in your own Seller Central report. _Free_
+- [Will I run out of money?](https://sundaybysunday.com/resources/tools/will-i-run-out-of-money) — See how many months your business money will last, using your bank balance, monthly income, monthly costs and one large upcoming bill. No sign-up. _Free_
+- [Paycheck50](https://paycheck50.com/) — Paycheck calculators for all 50 US states: take-home pay after federal and state taxes, plus hourly, overtime and bonus calculators. _Free_
+- [CalcHub](https://calchub-kappa-lyart.vercel.app/) — Free online calculators for profit margin, compound interest, loans, savings, zakat, currency and discounts, with plain-English guides and no sign-up. _Free_
 
 ### Developer Tools
 
@@ -277,6 +287,16 @@ A community directory of free online tools submitted by their makers — calcula
 - [PwdFortress Password CSV Converter](https://www.pwdfortress.com/en/tools/password-csv-converter) — Convert password-manager CSV exports between common formats in your browser, flagging reused and weak passwords without uploading the file. _Free_
 - [Screen Test by ToolsOfWeb](https://www.toolsofweb.com/tools/dev/screen-test) — Check screen resolution, PPI and measured refresh rate, with dead-pixel, backlight-bleed and banding patterns plus a copyable verdict report, no signup. _Free_
 - [CSV to Table](https://csvtotable.org/) — Converts CSV text or files into a sortable, searchable table in the browser, with export to HTML, Excel, Markdown and JSON. _Free_
+- [HAR Viewer & Sanitizer](https://toolsofweb.com/tools/dev/har-viewer) — Client-side HAR viewer and sanitizer: leak audit finds every copy of each secret including encoded forms, removes them, verifies none remain, no upload, no ads. _Free_
+- [CloudGPUCalc Cloud GPU Price Comparison](https://cloudgpucalc.com/) — Compare observed cloud GPU hourly rates across seven providers, filtered by GPU model, VRAM, billing type and card allocation. _Free_
+- [CloudGPUCalc LLM VRAM Calculator](https://cloudgpucalc.com/llm-vram-calculator/) — Estimate LLM inference memory from model geometry, weight precision, context length, batch size, attention cache and runtime overhead in your browser. _Free_
+- [CloudGPUCalc Fine-Tuning & Inference Cost Estimator](https://cloudgpucalc.com/gpu-cost-estimator/) — Estimate monthly LLM inference spend or one fine-tuning run's cost from measured throughput, hourly GPU rates, scaling and idle time. _Free_
+- [FacturSeal XRechnung & ZUGFeRD Error Code Fixer](https://facturseal.newideas.cc/tools/xrechnung-error-code-fixer/) — Browser-local English and German lookup and XML fixer for 34 XRechnung, ZUGFeRD, and Peppol error codes, highlighting failing lines with UBL and CII fixes. _Freemium_
+- [JSONPathDesk](https://jsonpathdesk.com/) — Find values in JSON with JSONPath expressions in your browser; large integers keep their exact source text and matches can be copied or downloaded. _Free_
+- [MarkupSprig XML to JSON](https://markupsprig.com/) — Convert well-formed XML to JSON in your browser with documented rules for attributes, text and repeated elements; a separate page converts XML to CSV. _Free_
+- [Number Base Converter](https://base-converter.com/) — Convert integers between binary, decimal and hexadecimal in your browser, with exact results for numbers larger than 64 bits and no sign-up. _Free_
+- [FormatSpot](https://formatspot.com/json-repair) — Repair broken or truncated LLM JSON in your browser and convert it to CSV, YAML, SQL, TypeScript, Zod, JSON Schema or XML. _Free_
+- [Rowtation](https://rowtation.pages.dev/) — Open, view, sort, search and edit CSV, TSV, JSON, NDJSON and XML files in the browser, then export to any of those formats. _Free_
 
 ### Calculator Tools
 
@@ -491,6 +511,25 @@ A community directory of free online tools submitted by their makers — calcula
 - [Calcfluence](https://calcfluence.com) — Free calculators estimating YouTube, Instagram and TikTok creator earnings from published rate ranges, with instant results and no sign-up required. _Free_
 - [Sumbelo](https://sumbelo.es) — Free Spanish calculators for net salary, unemployment, mortgages, taxes, health and everyday costs, with instant results and no sign-up. _Free_
 - [HouseHaven](https://www.gethousehaven.com/) — Free home improvement calculators for roofing, flooring, concrete, paint, landscaping and renovation projects, usable in the browser without signing up. _Free_
+- [Support Cost Calculator](https://fasttikmp3.com/tools/support-cost-calculator) — Estimate monthly support hours, cost, AI deflection savings and break-even percentage from conversation volume, handling minutes and hourly support cost. _Free_
+- [Your Death Clock](https://yourdeathclock.com/) — Calculate remaining years, survival odds to 80, 90, and 100, and aging-parent holiday visits using official SSA, ONS, and UN life tables. _Free_
+- [ShipDensity NMFC Freight Class Calculator](https://shipdensity.com/) — Calculate NMFC 13-tier freight class from handling-unit dimensions and weight, with density, volume and reclassification-risk checks in your browser. _Free_
+- [ShipDensity Freight Density Calculator](https://shipdensity.com/freight-density-calculator/) — Combine handling units to calculate freight density in PCF and kilograms per cubic meter, with volume, gross weight and class shown. _Free_
+- [ShipDensity CBM Calculator](https://shipdensity.com/cbm-calculator/) — Total mixed cartons in CBM and compare air dimensional weight, ocean weight-measure and practical 20ft and 40ft container loading limits. _Free_
+- [ShipDensity Dimensional Weight Calculator](https://shipdensity.com/dimensional-weight-calculator/) — Compare UPS, FedEx, USPS and DHL dimensional and billable package weights side by side using carrier divisors and rounding rules. _Free_
+- [ShipDensity Pallet Stacking Calculator](https://shipdensity.com/pallet-calculator/) — Plan carton layers on GMA, EPAL, ISO or custom pallets, comparing rotations, cartons per pallet, gross weight and loaded height. _Free_
+- [3D Filament Spool Weight & Remaining Length Calculator](https://apps.newideas.cc/tools/3d-filament-spool-weight-calculator/) — Weigh partial PLA, PETG, or ABS spools against 13 empty-reel tare presets, convert grams to meters, and check multi-plate print fit in-browser. _Free_
+- [ConcretePourCalc](https://concretepourcalc.com/) — Free concrete calculators for slabs, footings, driveways and patios — cubic yards, 40/60/80 lb bag counts and ready-mix cost, no signup. _Free_
+- [True Cost Calculator (Is It Worth Buying)](https://isitworthbuying.org/tools/true-cost-calculator/) — Free browser-local ownership calculator comparing sticker price, checkout upsells, subscriptions, return-shipping risk, and three-year costs against retail benchmarks for preset or custom products. _Free_
+- [Intelligent Calculator](https://intelcalculator.com/) — Hundreds of free online calculators with formulas and worked examples for finance, math, health, construction, and conversions, usable instantly without signup. _Free_
+- [aivd.ai AI Video Cost Calculator](https://aivd.ai/video-cost-calculator) — Compare per-clip AI video generation credit costs across Kling, Veo, Hailuo, Seedance, Wan, and Vidu models by resolution, duration, and audio settings. _Freemium_
+- [Pakistan Bijli Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/bijli-bill-calculator.html) — Estimate a Pakistan electricity bill from units used using NEPRA slabs, taxes and surcharges; interface mixes English with Roman Urdu. _Free_
+- [VixWall LED Wall Calculator](https://vixwall.com/calculator) — Free browser-based LED video wall calculator for sizing cabinet matrices, native resolution, NovaStar ports, peak circuit amps, 5-year power TCO, and client-side BOM PDF. _Free_
+- [Pixels to Inches Converter](https://pixels-to-inches-converter.com/) — Convert pixels to inches, centimetres or millimetres at a chosen PPI, work out pixels for a print size, and calculate screen pixel density. _Free_
+- [Website-Kosten-Rechner](https://webseite-kosten.de/website-kosten-rechner/) — German-language calculator that estimates the price of a new website from its type, page count and features, based on the published prices of Webseite-Kosten.de. _Free_
+- [DestinyField](https://destinyfield.com) — BaZi chart, feng shui Kua and flying-star calculators, Chinese zodiac and auspicious-date tools that run instantly in your browser. _Freemium_
+- [HenMath](https://henmath.com) — Free backyard chicken flock planner with coop, feed and egg-cost calculators, a breed database, and US city chicken-rule guides. _Free_
+- [RafterNest](https://www.rafternest.com) — Free home renovation calculators for paint, flooring, roofing and material costs, with DIY guides explaining measurements, waste factors and price ranges. _Free_
 
 ### AI Tools
 
@@ -656,6 +695,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [PDF Smart Kit](https://pdfsmartkit.org/) — Browser-based suite of 36 PDF tools for organizing, converting, editing and securing files, with no signup, uploads or watermarks. _Free_
 - [LabelPDF](https://labelpdf.app/) — Create millimeter-accurate vector PDF labels, Avery-compatible sheets, 4x6 thermal shipping labels, Excel batch mailers, and Amazon FNSKU barcodes locally with zero login. _Free_
 - [ZeePDF](https://pdf.zeeconvert.com/) — Merge, split, sign, compress and convert PDF files in the browser, or increase a small PDF to a chosen size. _Free_
+- [Print Grid Fit](https://printgridfit.com/) — Free printable graph paper PDFs in US Letter and A4 with exact square counts and a printed ruler scale check without login. _Free_
+- [CECO PDF](https://cecopdf.com/) — Replace a wrong word in a PDF or scan in the document's own font, with page-by-page comparison; download requires email confirmation. _Freemium_
+- [Toolful](https://toolful.app/) — Free PDF, image and calculator tools that run locally in your browser, with no upload, account, watermark or daily quota. _Free_
 
 ### Productivity Tools
 
@@ -717,6 +759,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Nofuzz](https://nofuzztools.com/en) — Free browser tools that merge and sign PDFs, create QR codes, convert images and run quick calculations, with no account needed. _Free_
 - [KI-Lebenslauf ATS-Check](https://ki-lebenslauf.de/ats-check/) — Free German-language resume checker that shows the text and reading order an applicant tracking system extracts from your PDF, without account or subscription. _Free_
 - [GridFix](https://gridfix.site) — Free browser tools for fixing spreadsheet and CSV data, resizing and converting images, and merging, splitting or compressing PDF files. _Free_
+- [Meeting Cost Calculator](https://fasttikmp3.com/tools/meeting-cost-calculator) — Calculate per-meeting, weekly and monthly meeting cost from attendee count, average hourly rate and duration, plus savings from ending early. _Free_
+- [ContractMint](https://contractmint-8b6.pages.dev) — Draft freelance statements of work, consulting agreements, monthly retainers, and NDAs locally in your browser, with vector PDF export and zero uploads. _Freemium_
+- [Simple Counter](https://www.simplecounter.net/) — Free online counters for clicks, tally marks, reps, people and countdowns, with printable tally sheets and no signup needed. _Free_
+- [LetsRandomize](https://letsrandomize.org) — Free collection of 36 browser random tools including a spinning wheel, list randomizer and team generator, with a paid Pro workspace planned. _Freemium_
 
 ### Travel Tools
 
@@ -747,6 +793,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Holy Memory Christmas Cards](https://holy-memory.com/wishes) — Free browser tool that makes animated Christmas cards with Bible verses, a wax-sealed envelope, and share links, with no signup. _Free_
 - [Virtual Chapel Daily Bible Verse Card Maker](https://virtualchapel.org/tools/daily-bible-verse-card/) — Creates shareable daily Bible verse and morning prayer cards as PNG or printable PDF in story and square formats, without login. _Free_
 - [E-Card Maker](https://huain12.github.io/ecard-maker/) — Create animated greeting cards in your browser from templates for birthdays, weddings, anniversaries and festivals, then download or share them. _Free_
+- [FontTry](https://fonttry.com/) — Preview fonts listed for commercial use with your own text, check missing glyphs, and export styled titles as transparent PNG files. _Free_
+- [CadToPage DXF and DWG to PDF](https://cadtopage.com/) — Open supported 2D DXF and DWG drawings in your browser, see which entities could not be drawn, and export a fitted A4 raster PDF. _Free_
 
 ### SEO Tools
 
@@ -770,6 +818,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Krawlup](https://krawlup.com/site-report) — Run a free website report covering page speed, AI crawler access, trust and security checks, with two scans monthly, no signup. _Freemium_
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Scores one web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a report link to share. _Free_
 - [Enfect Bulk URL Checker](https://www.enfect.com/url-tools/bulk-checker) — Check HTTP status codes and response times for lists of URLs, find broken links, and export results to CSV without signup. _Free_
+- [QueryMint](https://querymint.pages.dev/) — Analyze Google Search Console CSV exports locally to detect keyword cannibalization, striking-distance CTR opportunities and topic clusters; free up to 2,500 rows. _Freemium_
 
 ### Social Media Tools
 
@@ -799,6 +848,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [SavePop](https://savepop.app) — Free online downloader to save public videos from major social platforms in SD, HD, or MP3 where available, without login. _Free_
 - [Friendvent](https://friendvent.com/) — Create one free advent calendar link, let friends fill the 24 doors, and open one a day in December. _Freemium_
 - [FollowerChange](https://followerchange.com/compare-followers) — Compare your Instagram followers and following from your own data export, entirely in your browser, with no password, login, or upload required. _Free_
+- [iStoryTracker](https://istorytracker.com/) — View public Instagram Stories, Highlights, posts and Reels anonymously without login; one free Story and Posts search daily, downloads require paid plan. _Freemium_
+- [FontDecor](https://fontdecor.com/) — Free fancy text and font generators with copy-paste styles, symbols and text effects for social media bios, captions and messages. _Free_
 
 ### Audio Tools
 
@@ -814,6 +865,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) — Free sleep sounds and white noise played in your browser to help you relax and sleep. _Free_
 - [SoundboardTap](https://soundboardtap.com/) — Play browser-synthesized Web Audio soundboard presets, customize a pad board, and export WAV clips locally without installing anything. _Free_
 - [Fix My Speaker](https://huain12.github.io/fix-my-speaker/) — Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, with no sign-up required. _Free_
+- [SemitoneDock WAV Pitch Changer](https://semitonedock.com/) — Change the pitch of a 16-bit WAV file by whole semitones in your browser without changing its duration; a separate page transposes chords. _Free_
 
 ### Hindi Tools
 
@@ -823,6 +875,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 - [CatSafeCheck Universal Safety Lookup](https://catsafecheck.com/tools/universal-lookup) — Check whether foods, houseplants, essential oils and household products are safe or toxic for cats. _Free_
 - [Pet OrangeStars](https://pet.leaforangestars.com/) — Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides. _Free_
+- [Dotdog](https://www.dotdog.net) — Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned

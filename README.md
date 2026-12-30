@@ -545,6 +545,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Home Sale Net Proceeds Calculator](https://realtorsmatch.com/home-sale-net-proceeds-calculator) — Estimates what a US home seller keeps after loan payoffs, agent fees and closing costs, compares three prices and prints a net sheet. _Free_
 - [Solvezi Scientific Calculator](https://www.solvezi.com/math-tools/scientific-calculator) — Free online scientific calculator with trigonometry, logarithms, powers, roots and factorials, DEG and RAD modes, memory functions and no sign-up required. _Free_
 - [Electric Trike Range Calculator](https://etrikeparts.com/electric-trike-range-calculator) — Estimate electric trike range from battery voltage, capacity, load, speed, terrain, temperature and pedaling, then compare the same trip at other speeds. _Free_
+- [BrickAndBudget](https://brickandbudget.com/) — Twelve free US home cost calculators with dated, sourced, editable rates, separate materials and labor lines, shopping lists, and no sign-up. _Free_
 
 ### AI Tools
 
@@ -918,8 +919,6 @@ A community directory of free online tools submitted by their makers — calcula
 
 - [CatSafeCheck Universal Safety Lookup](https://catsafecheck.com/tools/universal-lookup) — Check whether foods, houseplants, essential oils and household products are safe or toxic for cats. _Free_
 - [Pet OrangeStars](https://pet.leaforangestars.com/) — Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides. _Free_
-- [Dotdog](https://www.dotdog.net) — Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight. _Free_
-- [PetCalcly](https://petcalcly.com/) — Free calculators for dogs, cats, fish and birds covering age, feeding, calories, pregnancy, weight and care costs, with formulas and worked examples shown. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
